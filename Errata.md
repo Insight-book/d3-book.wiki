@@ -3,4 +3,5 @@
 
 - 6쪽 그림1.4: "스페인"과 "체코" 사이에서 "스위스"가 빠짐. 가장 끝의 "아이슬란드"가 중복
 - 52쪽 선의 위치 및 크기 표: x2, y2 설명에서 반지름 -> 좌표
+- 100쪽 var body = d3.select("body") 끝에 ; 빠짐
 - 193쪽 'data(data)enter().append("rect")' -> 'data(data).enter().append("rect")'
